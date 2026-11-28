@@ -5,10 +5,12 @@
 
 ## Current Overview
 
-- 🔭 I’m currently working on Full Stack both MERT and PERN
-- 🌱 I’m currently learning Unit Testing
-- 💬 Ask me about HTML, CSS, JavaScript, React and Next
-- ⚡ Fun fact: I love to solve real life problems with programming
+🔭 I’m currently developing a multi-tenant B2B SaaS platform as a Full Stack Developer.
+💻 I work with React, TypeScript, Node.js, PostgreSQL, and AWS.
+🌱 I’m currently exploring system design, agentic engineering, agent development with RAG.
+💬 Ask me about full-stack development, JavaScript, TypeScript, React, Node.js, and PostgreSQL.
+🚀 I’m passionate about building scalable, efficient, and maintainable software solutions.
+⚡ Fun fact: I love solving real-world problems through programming.
 
 ## Technologies that I know
 
