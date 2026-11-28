@@ -5,12 +5,12 @@
 
 ## Current Overview
 
-🔭 I’m currently developing a multi-tenant B2B SaaS platform as a Full Stack Developer.
-💻 I work with React, TypeScript, Node.js, PostgreSQL, and AWS.
-🌱 I’m currently exploring system design, agentic engineering, agent development with RAG.
-💬 Ask me about full-stack development, JavaScript, TypeScript, React, Node.js, and PostgreSQL.
-🚀 I’m passionate about building scalable, efficient, and maintainable software solutions.
-⚡ Fun fact: I love solving real-world problems through programming.
+- 🔭 I’m currently developing a multi-tenant B2B SaaS platform as a Full Stack Developer.
+- 💻 I work with React, TypeScript, Node.js, PostgreSQL, and AWS.
+- 🌱 I’m currently exploring system design, agentic engineering, agent development with RAG.
+- 💬 Ask me about full-stack development, JavaScript, TypeScript, React, Node.js, and PostgreSQL.
+- 🚀 I’m passionate about building scalable, efficient, and maintainable software solutions.
+- ⚡ Fun fact: I love solving real-world problems through programming.
 
 ## Technologies that I know
 
